@@ -1,0 +1,12 @@
+Restyle this 1984 Voltron frame as a modern 2026 animated-feature still, keeping the 1984 design EXACTLY. Follow the attached design references for the head and chest.
+
+CHECKLIST (must all be true):
+- HEAD: lion-head helmet, black crown, white face-guard frame, large GOLD HORNS on BOTH sides of the head (two symmetric gold horns), blue brow band, TWO glowing yellow eyes (both visible, warm yellow core with soft bloom), white face plate with a stern mouth line. Head must be large (about 1/5 of total height).
+- CHEST: red chest with a white-bordered shield crest containing FIVE vertical colour stripes (red, green, blue, yellow, white) and a gold V-shaped lion emblem in the centre. No cross.
+- PROPORTIONS: stocky 1984 super-robot build: wide chest, very large forearms, short thick legs, narrow gap between the legs, blocky feet.
+- ARMS: right arm (viewer's left) red shoulder, white upper arm, red forearm, dark hand. Left arm (viewer's right) white shoulder with green forearm, dark hand.
+- FEET: viewer's left foot white with blue accents; viewer's right foot white with yellow accents. No green on feet.
+- WINGS: two symmetric red-and-white wing panels on the upper back, both at the same height.
+- BACKGROUND: pure gold and cream radial sunburst, floating in space, no ground, no floor, no shadow under the feet.
+
+RENDER: crisp bold ink outlines, smooth two-tone cel shading, subtle rim light, luminous highlights on armour, soft bloom, fine film grain. Same pose and composition as the source frame. No text, no border, no watermark.
