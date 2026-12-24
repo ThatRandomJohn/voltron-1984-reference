@@ -1,0 +1,559 @@
+{
+ "shots": [
+  {
+   "id": "s01",
+   "label": "Space: five lights to Arus",
+   "src": "ep0/stitch/s01.mp4",
+   "in": 0.0,
+   "dur": 9.48,
+   "kind": "kling",
+   "lines": [
+    "n01"
+   ]
+  },
+  {
+   "id": "s02",
+   "label": "Lion Bay: Pidge and the key",
+   "src": "ep0/shots/s02.mp4",
+   "in": 0.0,
+   "dur": 5.4,
+   "kind": "kling",
+   "lines": [
+    "p02"
+   ]
+  },
+  {
+   "id": "s03",
+   "label": "Command deck: the key glows",
+   "src": "ep0/muse/s03.mp4",
+   "in": 0.0,
+   "dur": 8.56,
+   "kind": "muse",
+   "lines": [
+    "c03a",
+    "a03b"
+   ]
+  },
+  {
+   "id": "s03b",
+   "label": "Lion Bay: where the key was found",
+   "src": "ep0/stitch/s03b.mp4",
+   "in": 0.0,
+   "dur": 14.56,
+   "kind": "kling",
+   "lines": [
+    "k03c",
+    "p03d",
+    "k03e",
+    "n03f"
+   ]
+  },
+  {
+   "id": "s04",
+   "label": "Planet Doom: Zarkon, Lotor, Haggar",
+   "src": "ep0/stitch/s04.mp4",
+   "in": 0.0,
+   "dur": 21.1,
+   "kind": "muse",
+   "lines": [
+    "z04a",
+    "l04b",
+    "z04c",
+    "h04d"
+   ]
+  },
+  {
+   "id": "title",
+   "label": "TITLE CARD",
+   "src": "build/title.png",
+   "in": 0.0,
+   "dur": 2.4,
+   "kind": "card",
+   "lines": []
+  },
+  {
+   "id": "s05",
+   "label": "Allura on the valley ledge",
+   "src": "ep0/stitch/s05.mp4",
+   "in": 0.0,
+   "dur": 15.93,
+   "kind": "muse",
+   "lines": [
+    "a05a",
+    "k05b",
+    "a05c"
+   ]
+  },
+  {
+   "id": "s06",
+   "label": "The probe descends",
+   "src": "ep0/stitch/s06.mp4",
+   "in": 0.0,
+   "dur": 12.82,
+   "kind": "muse",
+   "lines": [
+    "h06a",
+    "l06b",
+    "n07"
+   ]
+  },
+  {
+   "id": "s07",
+   "label": "The probe lands, Manticore unfolds",
+   "src": "ep0/shots/s07.mp4",
+   "in": 0.0,
+   "dur": 3.4,
+   "kind": "kling",
+   "lines": []
+  },
+  {
+   "id": "s08",
+   "label": "Allura runs from the tail",
+   "src": "ep0/m10/d08_up.mp4",
+   "in": 0.0,
+   "dur": 9.03,
+   "kind": "muse",
+   "lines": [
+    "a08a",
+    "k08b",
+    "n09"
+   ]
+  },
+  {
+   "id": "s09",
+   "label": "Five Lions launch from the Castle",
+   "src": "ep0/shots/s09.mp4",
+   "in": 0.0,
+   "dur": 3.4,
+   "kind": "kling",
+   "lines": []
+  },
+  {
+   "id": "s10",
+   "label": "Manticore beam misses Allura",
+   "src": "ep0/shots/s10.mp4",
+   "in": 0.0,
+   "dur": 3.4,
+   "kind": "kling",
+   "lines": []
+  },
+  {
+   "id": "s11",
+   "label": "Lions land; tail hits Yellow",
+   "src": "ep0/stitch/s11.mp4",
+   "in": 0.0,
+   "dur": 19.05,
+   "kind": "muse",
+   "lines": [
+    "h11a",
+    "k11b",
+    "p11c",
+    "k11d",
+    "n12b"
+   ]
+  },
+  {
+   "id": "f_cols",
+   "label": "Formation: colour columns",
+   "src": "mc/src/f_columns.out.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "f_coc",
+   "label": "Formation: lightning cocoons",
+   "src": "mc/src/f_cocoons.out.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "f_limbs",
+   "label": "Formation: limbs fold",
+   "src": "mc/src/f_limbs.out.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "f_arms",
+   "label": "Formation: arms lock",
+   "src": "mc/src/f_arms.out.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "f_head",
+   "label": "Formation: face rises",
+   "src": "mc/src/f_head.out.mp4",
+   "in": 0.0,
+   "dur": 3.0,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "s13",
+   "label": "Voltron hurls the Manticore",
+   "src": "ep0/m10/d13_up.mp4",
+   "in": 0.0,
+   "dur": 8.43,
+   "kind": "muse",
+   "lines": [
+    "l13a",
+    "k13b"
+   ]
+  },
+  {
+   "id": "s14",
+   "label": "Allura opens the Star Vault",
+   "src": "ep0/m10/d14_up.mp4",
+   "in": 0.0,
+   "dur": 9.55,
+   "kind": "muse",
+   "lines": [
+    "a14a",
+    "n14b"
+   ]
+  },
+  {
+   "id": "s15",
+   "label": "Star Vault: the shield rises",
+   "src": "ep0/m10/e15_up.mp4",
+   "in": 0.0,
+   "dur": 8.82,
+   "kind": "muse",
+   "lines": [
+    "a15a",
+    "p15b",
+    "k15c"
+   ]
+  },
+  {
+   "id": "s16",
+   "label": "Manticore charges its cannon",
+   "src": "ep0/m10/e16_up.mp4",
+   "in": 0.0,
+   "dur": 9.4,
+   "kind": "muse",
+   "lines": [
+    "h16a",
+    "a16b"
+   ]
+  },
+  {
+   "id": "s17",
+   "label": "Star Shield turns the blast",
+   "src": "ep0/m10/e17_up.mp4",
+   "in": 0.0,
+   "dur": 8.27,
+   "kind": "muse",
+   "lines": [
+    "k17a",
+    "n17b"
+   ]
+  },
+  {
+   "id": "s18",
+   "label": "Second blast drives Voltron back",
+   "src": "ep0/stitch/s18.mp4",
+   "in": 0.0,
+   "dur": 4.91,
+   "kind": "kling",
+   "lines": [
+    "l18a",
+    "k18b"
+   ]
+  },
+  {
+   "id": "s_ign",
+   "label": "Blazing Sword ignites",
+   "src": "mc/src/s_ignite.out.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "s_rays",
+   "label": "Sword overhead, rays",
+   "src": "mc/src/s_rays.out.mp4",
+   "in": 0.0,
+   "dur": 2.4,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "s_clash",
+   "label": "Blade clash",
+   "src": "mc/src/s_clash.out.mp4",
+   "in": 0.0,
+   "dur": 2.2,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "b_fin",
+   "label": "Sword drive, flash, smoke",
+   "src": "mc/src/b_finish.out.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "kind": "mc",
+   "lines": []
+  },
+  {
+   "id": "s20",
+   "label": "The face in the smoke",
+   "src": "ep0/stitch/s20.mp4",
+   "in": 0.0,
+   "dur": 4.86,
+   "kind": "kling",
+   "lines": [
+    "n20"
+   ]
+  },
+  {
+   "id": "s21",
+   "label": "Aftermath: the dead key",
+   "src": "ep0/stitch/s21.mp4",
+   "in": 0.0,
+   "dur": 9.76,
+   "kind": "muse",
+   "lines": [
+    "p21a",
+    "k21b",
+    "a21c",
+    "k21d"
+   ]
+  },
+  {
+   "id": "s22",
+   "label": "Coran: incoming from Sven",
+   "src": "ep0/stitch/s22.mp4",
+   "in": 0.0,
+   "dur": 5.53,
+   "kind": "muse",
+   "lines": [
+    "c22a",
+    "k22b"
+   ]
+  },
+  {
+   "id": "s23",
+   "label": "The key tumbles in space",
+   "src": "ep0/stitch/s23.mp4",
+   "in": 0.0,
+   "dur": 5.48,
+   "kind": "muse",
+   "lines": [
+    "n23"
+   ]
+  },
+  {
+   "id": "endcard",
+   "label": "END CARD",
+   "src": "build/endcard.png",
+   "in": 0.0,
+   "dur": 4.0,
+   "kind": "card",
+   "lines": []
+  }
+ ],
+ "narr": [
+  {
+   "id": "n01",
+   "t": 0.3
+  },
+  {
+   "id": "p02",
+   "t": 9.78
+  },
+  {
+   "id": "c03a",
+   "t": 15.18
+  },
+  {
+   "id": "a03b",
+   "t": 21.79
+  },
+  {
+   "id": "k03c",
+   "t": 23.74
+  },
+  {
+   "id": "p03d",
+   "t": 26.92
+  },
+  {
+   "id": "k03e",
+   "t": 32.09
+  },
+  {
+   "id": "n03f",
+   "t": 33.68
+  },
+  {
+   "id": "z04a",
+   "t": 38.3
+  },
+  {
+   "id": "l04b",
+   "t": 47.57
+  },
+  {
+   "id": "z04c",
+   "t": 49.06
+  },
+  {
+   "id": "h04d",
+   "t": 55.51
+  },
+  {
+   "id": "a05a",
+   "t": 61.8
+  },
+  {
+   "id": "k05b",
+   "t": 67.7
+  },
+  {
+   "id": "a05c",
+   "t": 73.68
+  },
+  {
+   "id": "h06a",
+   "t": 77.73
+  },
+  {
+   "id": "l06b",
+   "t": 83.24
+  },
+  {
+   "id": "n07",
+   "t": 86.97
+  },
+  {
+   "id": "a08a",
+   "t": 93.95
+  },
+  {
+   "id": "k08b",
+   "t": 95.78
+  },
+  {
+   "id": "n09",
+   "t": 99.74
+  },
+  {
+   "id": "h11a",
+   "t": 109.78
+  },
+  {
+   "id": "k11b",
+   "t": 113.36
+  },
+  {
+   "id": "p11c",
+   "t": 120.85
+  },
+  {
+   "id": "k11d",
+   "t": 123.22
+  },
+  {
+   "id": "n12b",
+   "t": 127.11
+  },
+  {
+   "id": "l13a",
+   "t": 142.23
+  },
+  {
+   "id": "k13b",
+   "t": 145.41
+  },
+  {
+   "id": "a14a",
+   "t": 150.66
+  },
+  {
+   "id": "n14b",
+   "t": 153.84
+  },
+  {
+   "id": "a15a",
+   "t": 160.21
+  },
+  {
+   "id": "p15b",
+   "t": 163.08
+  },
+  {
+   "id": "k15c",
+   "t": 165.45
+  },
+  {
+   "id": "h16a",
+   "t": 169.03
+  },
+  {
+   "id": "a16b",
+   "t": 172.21
+  },
+  {
+   "id": "k17a",
+   "t": 178.43
+  },
+  {
+   "id": "n17b",
+   "t": 182.66
+  },
+  {
+   "id": "l18a",
+   "t": 186.7
+  },
+  {
+   "id": "k18b",
+   "t": 188.92
+  },
+  {
+   "id": "n20",
+   "t": 201.41
+  },
+  {
+   "id": "p21a",
+   "t": 206.27
+  },
+  {
+   "id": "k21b",
+   "t": 209.14
+  },
+  {
+   "id": "a21c",
+   "t": 212.25
+  },
+  {
+   "id": "k21d",
+   "t": 214.07
+  },
+  {
+   "id": "c22a",
+   "t": 216.03
+  },
+  {
+   "id": "k22b",
+   "t": 219.61
+  },
+  {
+   "id": "n23",
+   "t": 221.56
+  }
+ ],
+ "end": 230.74,
+ "short": []
+}
