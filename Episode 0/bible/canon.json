@@ -1,0 +1,44 @@
+{
+  "show": "Voltron: Defender of the Universe - Lion Force (1984)",
+  "continuity": "Fan continuation, Episode 0. Starts immediately after the events of the 1984 series, before Sven's return in 'The Lion Has New Claws'.",
+  "rules": [
+    "Five Lions: Black (Keith, head and torso), Red (Lance, right arm), Green (Pidge, left arm), Blue (Allura, right leg), Yellow (Hunk, left leg).",
+    "The Castle of Lions has five Lion keys. There is no sixth key in the original canon.",
+    "Sven was the original Blue Lion pilot and was injured; Allura flies Blue. Sven is not on Arus at the start of Episode 0.",
+    "Formation is always called in the same order: feet and legs (Blue, Yellow), arms and body (Red, Green), then Black forms the head.",
+    "The Blazing Sword is drawn only after Voltron is formed, with the call 'Form Blazing Sword'.",
+    "A Robeast is a living creature transformed by Haggar; its personality survives inside it.",
+    "Zarkon rules Planet Doom. Lotor commands its fleets. Haggar makes the Robeasts. Coba is the Drule soldier of the week.",
+    "The Castle of Lions sits on Arus with the Lion Bay beneath it; the Valley of the Sun Disc is nearby."
+  ],
+  "characters": {
+    "keith": {"role": "Black Lion pilot, commander", "knows": ["the five keys", "Sven's injury", "Lotor's tactics"], "does_not_know": ["the sixth key", "that the probe is carrying a Robeast"]},
+    "lance": {"role": "Red Lion pilot", "knows": ["the five keys"], "does_not_know": ["the sixth key"]},
+    "pidge": {"role": "Green Lion pilot, mechanic", "knows": ["the Castle systems", "the key reader wiring"], "does_not_know": ["what the sixth key opens"]},
+    "allura": {"role": "Blue Lion pilot, Princess of Arus", "knows": ["the royal vaults", "the legend of the first Voltron"], "does_not_know": ["that the sixth key opens the Star Vault"]},
+    "hunk": {"role": "Yellow Lion pilot", "knows": ["the Castle armoury"], "does_not_know": ["the sixth key"]},
+    "coran": {"role": "Royal adviser", "knows": ["the royal vaults", "the legend of the first Voltron"]},
+    "zarkon": {"role": "King of Planet Doom", "knows": ["the sixth key exists", "the Star Vault holds the first Voltron's shield"]},
+    "lotor": {"role": "Prince of Doom", "knows": ["the sixth key"]},
+    "haggar": {"role": "Court witch", "knows": ["the Star Vault", "the Manticore creature"]},
+    "coba": {"role": "Drule scout, Episode 0", "knows": ["the probe's route"], "does_not_know": ["that he will be made into a Robeast"]},
+    "manticore": {"role": "Robeast, Episode 0", "true_name": "Coba", "powers": ["lion-head cannon", "scorpion tail sting"], "weakness": "the chest seam where the human heart still beats"},
+    "sven": {"role": "Former Blue Lion pilot", "status": "recovering off Arus; not in Episode 0", "sets_up": "his return"}
+  },
+  "artifacts": {
+    "sixth_key": {"found": "Lion Bay service passage", "material": "white alloy, six-sided", "opens": "the Star Vault", "first_seen": "Episode 0"},
+    "star_vault": {"location": "beneath the Valley of the Sun Disc", "contents": "the first Voltron's shield"},
+    "star_shield": {"first_seen": "Episode 0", "function": "a six-point light shield that turns a Robeast's blast back", "cost": "drains Voltron's core; can be used once per charge"},
+    "blazing_sword": {"first_seen": "1984", "note": "unchanged in Episode 0"},
+    "robeast_probe": {"first_seen": "Episode 0", "function": "carries a Robeast inside a scout ship; a hollow lion-head prow"}
+  },
+  "timeline_added_by_episode_0": [
+    "Pidge finds a sixth key in the Lion Bay service passage.",
+    "Zarkon sends Coba's probe with a Robeast inside.",
+    "Allura opens the Star Vault; the first Voltron's shield is recovered.",
+    "Coba is transformed into the Manticore Robeast; the probe is destroyed.",
+    "Voltron uses the Star Shield for the first time and is drained by it.",
+    "Sven's recovery is mentioned; he is expected back on Arus."
+  ],
+  "unresolved_threads": ["what the Star Vault held besides the shield", "who made the sixth key", "Sven's return", "Lotor's interest in the sixth key"]
+}

@@ -1,0 +1,45 @@
+{
+  "look": "Modern 2026 animated-feature finish over the 1984 designs: crisp bold ink outlines, two-tone cel shading, rim light, soft bloom, fine film grain.",
+  "style_reference": "../../restyle/hero-sunburst-restyle-v2.png",
+  "backdrops": {
+    "space_gold": "black space, gold radial sunburst, embers",
+    "deep_space": "deep-blue starfield, coloured light columns, speed lines",
+    "pink_sky": "magenta-pink sky with white clouds for sword beats",
+    "valley": "Arus valley, purple peaks, huge white sun disc at dawn",
+    "castle": "Castle of Lions, blue sky with clouds, Lion Bay below"
+  },
+  "voltron_checklist": [
+    "lion-head helmet with two symmetric gold horns",
+    "two glowing yellow eyes",
+    "white face plate, blue brow band",
+    "red chest, shield crest of five vertical colour stripes (red, green, blue, yellow, white) with a gold V-shaped lion emblem",
+    "stocky build: wide chest, large forearms, short thick legs",
+    "right arm (viewer's left): red shoulder, white upper arm, red forearm, dark hand",
+    "left arm (viewer's right): white shoulder, green forearm, dark hand",
+    "feet: viewer's left white/blue, viewer's right white/yellow, no green on feet",
+    "two symmetric red-white wings",
+    "gold star belt buckle"
+  ],
+  "palette": {
+    "voltron_red": "#d6282e",
+    "voltron_green": "#2f8a4e",
+    "voltron_blue": "#2b5fa8",
+    "voltron_yellow": "#e0a92e",
+    "gold": "#ffc428",
+    "ink": "#12131a",
+    "pink_sky": "#d6337a",
+    "deep_space": "#0b1f5e"
+  },
+  "robeast_rule": "One dominant body colour plus one bright accent; reads against the blue sky; mouth and eyes are the focus.",
+  "new_designs": {
+    "manticore_robeast": "lion head with a dark mane and two red eyes, segmented purple-brown armoured body, scorpion tail with a red stinger, gold chest seam, roughly one third taller than Voltron",
+    "star_shield": "six-pointed translucent gold-white shield with a star in the centre and Voltron's lion emblem on the rim; floats in front of the chest, does not touch the hands",
+    "sixth_key": "white alloy, six-sided, a star cut into the bow, glows gold near the Star Vault",
+    "robeast_probe": "Drule scout ship, dark red hull, hollow lion-head prow, claw landing struts, blue engine glow"
+  },
+  "camera": {
+    "default": "slow push-in or crane; one idea per shot",
+    "action": "snap zoom, handheld shake on impacts, rays behind the silhouette on swings",
+    "length": "2.5-4.5 s per shot; no shot longer than 5 s"
+  }
+}

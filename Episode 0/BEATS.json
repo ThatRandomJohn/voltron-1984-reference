@@ -1,0 +1,36 @@
+{
+  "episode": "Episode 0 - The Sixth Key",
+  "target_runtime_s": 360,
+  "cold_open": [1, 2, 3, 4],
+  "act_one": [5, 6, 7, 8, 9, 10],
+  "act_two": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "tag": [21, 22, 23],
+  "reused_beats": {
+    "formation": {"clips": ["f_columns", "f_cocoons", "f_limbs", "f_arms", "f_head"], "duration_s": 12.0},
+    "ignition": {"clips": ["s_ignite", "s_rays"], "duration_s": 8.0},
+    "finisher": {"clips": ["s_clash", "b_finish"], "duration_s": 7.0}
+  },
+  "new_shots": [
+    {"id": 1, "title": "five lights cross space to Arus", "dur": 4.0, "backdrop": "deep_space", "characters": ["narrator"], "prompt": "Black space; five coloured lights (red, green, blue, yellow, white) streak across the frame toward a small blue planet with a white moon."},
+    {"id": 2, "title": "Pidge climbs from the service hatch with the key", "dur": 4.0, "backdrop": "castle", "characters": ["pidge"], "prompt": "Night in the Lion Bay; the green-suited young pilot with glasses climbs out of a floor service hatch holding a small white six-sided key that glows faint gold; the five Lions rest in their cradles behind him."},
+    {"id": 3, "title": "command deck, the key glows", "dur": 5.0, "backdrop": "castle", "characters": ["coran", "allura", "keith", "pidge"], "prompt": "Castle command deck at night; the white-haired adviser, the princess in her blue helmet, the black-haired commander and the green-suited mechanic lean over a console where a white six-sided key glows gold."},
+    {"id": 4, "title": "Zarkon, Lotor and Haggar on Doom", "dur": 5.0, "backdrop": "doom", "characters": ["zarkon", "lotor", "haggar"], "prompt": "Dark throne room on Planet Doom; the blue-skinned king on his throne, the dark-haired prince at his shoulder, the witch in her hood behind them with green light in her hands."},
+    {"id": 5, "title": "Allura on the valley ledge with the key", "dur": 4.0, "backdrop": "valley", "characters": ["allura"], "prompt": "Dawn over the valley; the princess in her blue flight suit stands on a rock ledge holding a white six-sided key that glows gold; a huge white sun disc rises over purple peaks behind her."},
+    {"id": 6, "title": "the probe descends through clouds", "dur": 4.0, "backdrop": "valley", "characters": [], "prompt": "A dark red Drule scout ship with a hollow lion-head prow drops through clouds over a rocky valley, claw struts folded, blue engine glow."},
+    {"id": 7, "title": "the probe lands, the Manticore unfolds", "dur": 5.0, "backdrop": "valley", "characters": ["manticore"], "prompt": "The dark red probe lands on claw struts; its lion-head prow opens and a huge Robeast unfolds from inside: a lion head with a dark mane and red eyes, segmented purple-brown armour, a scorpion tail rising behind it, green light spilling out."},
+    {"id": 8, "title": "Allura runs from the Manticore's tail", "dur": 4.0, "backdrop": "valley", "characters": ["allura", "manticore"], "prompt": "The princess in her blue flight suit sprints across rocks clutching a glowing gold key; behind her the Manticore Robeast lashes its scorpion tail and a stone spire crumbles."},
+    {"id": 9, "title": "five Lions launch from the Castle", "dur": 4.5, "backdrop": "castle", "characters": ["black_lion", "red_lion", "green_lion", "blue_lion", "yellow_lion"], "prompt": "The Castle of Lions on Arus; five bays fire in sequence and the five robotic lions streak out on coloured trails toward a valley."},
+    {"id": 10, "title": "Manticore beam misses Allura", "dur": 4.0, "backdrop": "valley", "characters": ["manticore"], "prompt": "The Manticore Robeast's lion head fires a column of blue-white energy across the valley; a rock where the princess stood a moment ago is gone, smoke and sparks."},
+    {"id": 11, "title": "Lions land around the Manticore; tail hits Yellow", "dur": 4.5, "backdrop": "valley", "characters": ["black_lion", "red_lion", "green_lion", "blue_lion", "yellow_lion", "manticore"], "prompt": "The five robotic lions land in a ring around the Manticore Robeast in a rocky valley; its scorpion tail whips out and catches the yellow lion across the shoulder, throwing it into a rock wall."},
+    {"id": 13, "title": "Voltron hurls the Manticore into the wall", "dur": 4.0, "backdrop": "valley", "characters": ["voltron", "manticore"], "prompt": "Voltron, the lion-headed super robot, grips the Manticore Robeast's scorpion tail in both hands and hurls it into a valley wall; dust and rubble."},
+    {"id": 14, "title": "Allura opens the Star Vault with the sixth key", "dur": 4.5, "backdrop": "valley", "characters": ["allura"], "prompt": "The princess in her blue flight suit climbs a stone stair to a cliff door carved with a six-pointed star, and presses a white six-sided key into the star; golden light spills from the opening door."},
+    {"id": 15, "title": "Star Vault: the Star Shield floats free", "dur": 4.0, "backdrop": "vault", "characters": ["allura"], "prompt": "A small round stone vault; a six-pointed shield of gold-white light floats above a pedestal; the princess in blue reaches for it as it flares and rises."},
+    {"id": 16, "title": "the Manticore rises and charges its cannon", "dur": 3.5, "backdrop": "valley", "characters": ["manticore"], "prompt": "The Manticore Robeast pulls itself out of rubble, mane smoking, red eyes blazing, lion head opening as blue-white light builds in its throat."},
+    {"id": 17, "title": "the Star Shield turns the first blast", "dur": 4.5, "backdrop": "valley", "characters": ["voltron", "manticore"], "prompt": "Voltron holds a six-pointed shield of gold-white light in front of his chest; a blue-white energy beam from the Manticore's mouth hits the shield and splits into a hundred rays, a few scoring Voltron's shoulder; the shield dims."},
+    {"id": 18, "title": "the second blast pushes Voltron back", "dur": 3.5, "backdrop": "valley", "characters": ["voltron", "manticore"], "prompt": "A second blue-white blast hits Voltron's fading star shield and drives him back a step, boots skidding in the dust, shield barely holding as a faint outline."},
+    {"id": 20, "title": "the face in the smoke", "dur": 3.0, "backdrop": "valley", "characters": ["manticore"], "prompt": "Smoke clears over the fallen Manticore Robeast; inside its lion mane a human man's face is visible, eyes closed, at peace."},
+    {"id": 21, "title": "aftermath: the dead key, the Lions", "dur": 4.5, "backdrop": "valley", "characters": ["pidge", "keith", "allura", "hunk", "lance"], "prompt": "Dawn light over the wreck of a dark red probe; the five pilots in their flight suits stand in a ring, the green-suited mechanic holding up a white six-sided key that has gone dark; the five robotic lions rest behind them."},
+    {"id": 22, "title": "Coran at the screens: incoming from Sven", "dur": 4.0, "backdrop": "castle", "characters": ["coran"], "prompt": "The white-haired adviser stands at a wall of screens in the Castle command deck; one screen flashes an incoming transmission; his face is lit by the glow."},
+    {"id": 23, "title": "the key tumbles in space, one gold pulse", "dur": 4.5, "backdrop": "deep_space", "characters": [], "prompt": "A white six-sided key tumbles slowly in black space, catching starlight; a faint gold pulse runs through it once."}
+  ]
+}
