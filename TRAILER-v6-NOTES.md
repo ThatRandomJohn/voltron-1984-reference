@@ -27,7 +27,7 @@ A/B audio: `1984-voice-clone-test.mp3` (original 1984 voice clip, then the clone
 - **Lip-synced lines** were re-voiced with ElevenLabs Voice Changer (speech-to-speech) on the
   existing performance, so timing and mouth shapes still match: Zarkon's order, Allura, Keith x2,
   Lance, Coran. Lotor has no 1984 sample yet (uses a Zarkon-clone pass).
-- **Coran** and **Lotor** still use a preset/clone placeholder.
+- **Lotor** now has his own on-model portrait and a 1080p Intone lip-sync clip (voice: ElevenLabs preset, no 1984 Lotor sample yet). **Coran** still uses a preset.
 
 ## The 100% new shot list (26 shots + 2 cards)
 
@@ -37,7 +37,7 @@ A/B audio: `1984-voice-clone-test.mp3` (original 1984 voice clip, then the clone
 | 4.4-8.8 | Sven's empty cradle, Keith's back | Kling pro, new key frame |
 | 8.8-13.8 | Command deck, six worried faces | Kling pro, new key frame |
 | 13.8-22.9 | Zarkon's order (lip) | Intone 1080p |
-| 22.9-27.9 | Lotor (lip) | Intone 1080p |
+| 22.9-27.9 | Lotor (lip, on-model Lotor portrait) | Intone 1080p |
 | 27.9-30.5 | Title card | card |
 | 30.5-35.6 | Vehicle Vault | Kling pro |
 | 35.6-39.8 | Fifteen vehicles launch | Kling pro |
