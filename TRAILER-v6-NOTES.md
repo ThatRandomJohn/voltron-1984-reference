@@ -16,9 +16,11 @@ A/B audio: `1984-voice-clone-test.mp3` (original 1984 voice clip, then the clone
 
 ## Voices: what was cloned, and the honest limits
 
-- Cloned from **S01E01 of the 1984 series** (archive.org `voltron-lion-force`, 480p, audio cleaned
-  highpass/lowpass): narrator, Keith, Allura, Hunk, Zarkon, Lance, Pidge. Samples are 5-11 s of
-  clean dialogue each.
+- Cloned from **the 1984 series** (archive.org `voltron-lion-force`, 480p, audio cleaned
+  highpass/lowpass): narrator, Keith, Allura, Hunk, Zarkon, Lance, Pidge (S01E01) and Coran
+  (S01E03) and Lotor (S01E03, Prince Bocar - the prince's voice is the closest clean match to a
+  young male villain; Lotor himself has few lines in the first three episodes). Samples are 5-11 s
+  of clean dialogue each.
 - **Pitch check (f0, median):** the clone voices land close to the 1984 originals: Zarkon clone
   122 Hz vs 1984 148-193 Hz (deeper than source), Keith 167-184 vs 235 Hz, Allura 171 vs 198 Hz,
   Lance 134 vs 192 Hz, narrator 113-124 vs 121 Hz. They sound like the same *kind* of voice, not
@@ -27,7 +29,8 @@ A/B audio: `1984-voice-clone-test.mp3` (original 1984 voice clip, then the clone
 - **Lip-synced lines** were re-voiced with ElevenLabs Voice Changer (speech-to-speech) on the
   existing performance, so timing and mouth shapes still match: Zarkon's order, Allura, Keith x2,
   Lance, Coran. Lotor has no 1984 sample yet (uses a Zarkon-clone pass).
-- **Lotor** now has his own on-model portrait and a 1080p Intone lip-sync clip (voice: ElevenLabs preset, no 1984 Lotor sample yet). **Coran** still uses a preset.
+- **Lotor** now has his own on-model portrait and a 1080p Intone lip-sync clip, voiced by the
+  Bocar clone (S01E03). **Coran** is voiced by the Coran clone (S01E03).
 
 ## The 100% new shot list (26 shots + 2 cards)
 
